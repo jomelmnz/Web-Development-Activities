@@ -1,0 +1,74 @@
+:root {
+  --hy-night: #0f2a22;
+  --hy-forest: #1d4a38;
+  --hy-parchment: #efe2bd;
+  --hy-parchment-deep: #e0cd9a;
+  --hy-ink: #3a2a14;
+  --hy-gold: #c9a227;
+  --hy-gold-bright: #f0cf63;
+  --hy-sheikah: #4fd1c5;
+
+  --bs-body-font-family: "Cormorant Garamond", Georgia, serif;
+  --bs-body-color: var(--hy-ink);
+  --bs-primary: var(--hy-gold);
+  --bs-primary-rgb: 201, 162, 39;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.card-title {
+  font-family: "Cinzel", Georgia, serif;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--hy-ink);
+}
+
+#detailContainer .card {
+  position: relative;
+  background:
+    radial-gradient(
+      ellipse at 30% 20%,
+      rgba(255, 255, 255, 0.35),
+      transparent 60%
+    ),
+    linear-gradient(160deg, var(--hy-parchment), var(--hy-parchment-deep));
+  color: var(--hy-ink);
+  border: 3px solid var(--hy-gold);
+  border-radius: 4px;
+  box-shadow:
+    inset 0 0 0 6px var(--hy-parchment),
+    inset 0 0 0 8px rgba(201, 162, 39, 0.7),
+    0 0 0 1px #000,
+    0 14px 40px rgba(0, 0, 0, 0.55);
+}
+
+#detailContainer .card-body {
+  padding: 2.25rem 2.5rem;
+}
+
+#detailContainer h1::after,
+#detailContainer h2::after,
+#detailContainer .card-title::after {
+  content: "";
+  display: block;
+  height: 2px;
+  margin: 0.6rem 0 1rem;
+  background: linear-gradient(90deg, var(--hy-gold), transparent);
+}
+
+#detailContainer img {
+  border: 3px solid var(--hy-gold);
+  outline: 1px solid #000;
+  border-radius: 2px;
+  background: var(--hy-night);
+  max-width: 100%;
+}
+
+.text-muted,
+.text-secondary {
+  color: #6b5733 !important;
+}

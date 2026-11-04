@@ -1,28 +1,13 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: "Cinzel", serif;
-}
-
 :root {
   --color-text-primary: #1f2936;
   --color-text-placeholder: #798eae;
   --color-bg-primary: #f9fafb;
   --color-bg-secondary: #ececfd;
-  --color-bg-sidebar: #fffcee;
+  --color-bg-sidebar: rgb(255, 251, 237);
   --color-border-hr: #e2e8f0;
   --color-hover-primary: #4aba91;
   --color-hover-secondary: #e2e2fb;
   --color-shadow: rgba(0, 0, 0, 0.05);
-}
-
-body {
-  background-image: url("assets/img/bg.jpg");
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
 }
 
 .sidebar {
@@ -157,30 +142,6 @@ body {
 .site-nav .sidebar-toggle {
     position: unset;
 }
-
-.container {
-    display: flex;
-}
-
-.container .main-content {
-    flex: 1;
-    padding: 30px;
-    color: var(--color-text-primary);
-}
-
-.main-content .page-title {
-    font-size: 1.5rem;
-    font-weight: 600;
-    margin-bottom: 20px;
-}
-
-.main-content .card {
-    border-radius: 8px;
-    padding: 20px;
-    background-color: var(--color-bg-sidebar);
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-}
-
 
 @media (max-width: 768px) {
     body::before {
