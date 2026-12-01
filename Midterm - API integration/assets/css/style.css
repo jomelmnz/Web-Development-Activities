@@ -14,3 +14,13 @@ body {
   background-attachment: fixed;
 }
 
+#cardsContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+  gap: 1.5rem;
+}
+
+#cardsContainer > p {
+  grid-column: 1 / -1;
+}
+

@@ -13,7 +13,7 @@ const elCardsContainer = document.getElementById("cardsContainer");
 
         return `
         <a href="view.html?id=${item.id}" class="text-decoration-none text-dark">
-          <div class="card h-100" style="width: 13rem; cursor: pointer;">
+          <div class="card h-100" style="cursor: pointer;">
             <img src="${item.image}" class="card-img-top" alt="${name}" />
             <div class="card-body p-3">
               <h6 class="card-title">${name}</h6>
